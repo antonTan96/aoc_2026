@@ -93,13 +93,11 @@ npx wrangler deploy
 │   ├── index.html       # Single Page Application
 │   ├── style.css        # Responsive dark theme & styling
 │   └── app.js           # Client-side routing, API fetching & Prism highlight
-├── src/                 # Cloudflare Worker implementation
-│   ├── index.js         # Worker entry point (REST API & ASSETS delegation)
-│   ├── solutions.data.js# Bundled day metadata and solutions
-│   └── solutions.json   # Solutions dataset JSON
+├── worker.py            # Native Cloudflare Python Worker (REST API & ASSETS)
+├── solutions_data.py    # Auto-generated solutions dataset module
 ├── scripts/
-│   └── build-data.js    # Data bundler script (runs on build/watch)
-├── wrangler.json        # Cloudflare Wrangler configuration
+│   └── build_data.py    # Python data bundler script (runs on build/watch)
+├── wrangler.json        # Cloudflare Wrangler configuration (Python workers)
 ├── package.json         # Node.js project manifest & scripts
 ├── server.py            # Backend Python server (REST API & static file server)
 ├── Dockerfile           # Production Docker container definition

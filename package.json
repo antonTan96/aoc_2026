@@ -1,10 +1,9 @@
 {
   "name": "aoc-explorer",
   "version": "1.0.0",
-  "description": "Advent of Code Python Solutions Explorer",
-  "type": "module",
+  "description": "Advent of Code Python Solutions Explorer on Cloudflare Python Workers",
   "scripts": {
-    "build": "node scripts/build-data.js",
+    "build": "python scripts/build_data.py",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },

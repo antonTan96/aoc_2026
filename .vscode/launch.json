@@ -5,7 +5,7 @@
             "type": "node",
             "request": "launch",
             "name": "Debug dev script",
-            "cwd": "${workspaceFolder}/typescript_things",
+            "cwd": "${workspaceFolder}",
             "runtimeExecutable": "npm",
             "runtimeArgs": [
                 "run",

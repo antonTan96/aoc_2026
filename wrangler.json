@@ -1,17 +1,17 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "aoc-explorer",
-  "main": "src/index.js",
+  "main": "worker.py",
   "compatibility_date": "2025-02-14",
   "compatibility_flags": [
-    "nodejs_compat"
+    "python_workers"
   ],
   "assets": {
     "directory": "./web",
     "binding": "ASSETS"
   },
   "build": {
-    "command": "node scripts/build-data.js",
+    "command": "python scripts/build_data.py",
     "watch_dir": "day_*"
   }
 }
