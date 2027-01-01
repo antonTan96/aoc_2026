@@ -4,16 +4,16 @@ with open(file_path, 'r') as file:
     content = file.read()
 lines = content.splitlines()
 graph = {}
-end_state = "fft"
+end_state = "out"
 for line in lines:
     key, endpoints = line.split(':')
     graph[key] = endpoints.split() if endpoints else []
-start = 'svr'
+start = 'you'
 q = []
 q.append(start)
 total = 0
 while q:
-    current = q.pop(0)
+    current = q.pop(-1)
     if current == end_state:
         total += 1
     if current not in graph:
